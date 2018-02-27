@@ -15,7 +15,7 @@ Navigate to System » Tools » Compilation. Check and see if Magento’s compila
 
 ***
 
-**3.  Copy the App and Lib files from the .zip package to your Magento Root using FTP**
+**3.  Copy the App, Lib and Skin files from the mollie-magento-X.X.X.zip package to your Magento Root using FTP**
 
 Extract the Mollie ZIP-file (using Winzip, WinRar, etc) and upload the app and lib folder to the root directory of the Magento installation. (You should not upload any other present folder within the supplied zip file, only these directory).
 
