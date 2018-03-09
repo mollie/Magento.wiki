@@ -1,6 +1,7 @@
-Download the latest package from the release tab. Make sure the Package name is like mollie-magento.x.x.x.zip and shows the latest version number.
+Download the latest package from the release tab. 
+Make sure the Package name is like mollie-magento.x.x.x.zip and shows the latest version number.
 
-## Install or update using FTP 
+## Install using FTP 
    Step-by-step to install the Magento® 1 extension by FTP transfer:
    
 **1.  Enable the Caches in your Magento® store**
@@ -19,7 +20,7 @@ Navigate to System » Tools » Compilation. Check and see if Magento’s compila
 
 Extract the Mollie ZIP-file (using Winzip, WinRar, etc) and upload the app and lib folder to the root directory of the Magento installation. (You should not upload any other present folder within the supplied zip file, only these directory).
 
-All folders should match the existing folder structure. If one of our extensions is already installed and you're updating it, make sure to overwrite the existing files of the extension.
+All folders should match the existing folder structure. If the Mollie extension is already installed and you're updating it, make sure to overwrite the existing files of the extension.
 
 **Note:** Warning for Mac OS users using Transmit. If you are installing the extension in a local environment or you are using Transmit, make sure to merge and not to replace the existing folder's contents. Otherwise, your app folder will be gone.
 
