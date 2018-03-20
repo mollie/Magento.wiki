@@ -37,9 +37,15 @@ A: Whenever your Logfile says "API Key Invalid" you need to double check if you 
 
 ---
 
-**Q: The Selftest shows a red cross, what's next?**
+**Q: Selftest Result; The Mollie API client for PHP is not installed. What's next?**
 
-A: If the selftest isn't successfully showing all the green checkmarks you should contact your hosting-company to make sure that your server meets the Mollie and Magento® server requirements. 
+A: Make sure that you've downloaded the latest version packages from the release tab with the filename mollie-magento-4.x.x.zip as that package contains the API client. You can upload the lib/mollie folder from the .ZIP file to your Magento Root folder or reinstall the complete package.
+
+---
+
+**Q: Selftest Result; Shows a red cross value. What's next?**
+
+A: If the self test isn't showing all green checkmarks you should check the notification and contact your hosting or development company to make sure that your server and Magento configuration meets the Mollie requirements.
 
 ---
 
