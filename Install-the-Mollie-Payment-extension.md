@@ -1,4 +1,4 @@
-Download the latest package from the release tab. 
+Download the latest package from the [release tab](https://github.com/mollie/Magento/releases). 
 Make sure the Package name is like mollie-magento.x.x.x.zip and shows the latest version number.
 
 ## Install using FTP 
