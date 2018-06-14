@@ -77,3 +77,20 @@ A: Go to the configuration page of the extension and open the Store-view selecto
 Select the option that you want to manage for that Store-view by disabling the checkbox "use_website". In this way you can use other API details or settings for each Store-view.
 
 ---
+
+**Q: Why are my Payment Icons not shown when using OneStepCheckout?**
+
+A: The current version the the OneStepCheckout (4.5.8) is missing the getMethodLabelAfterHtml output. To add this, locate /app/design/frontend/base/default/template/onestepcheckout/payment_method.phtml and change the following:
+
+Around line 82, replace:
+
+`<label for="p_method_<?php echo $_code ?>"><?php echo $_method->getTitle() ?></label>`
+
+
+With:
+
+`<label for="p_method_<?php echo $_code ?>"><?php echo $this->escapeHtml($this->getMethodTitle($_method)) ?> <?php echo $this->getMethodLabelAfterHtml($_method) ?></label>`
+
+OneStepCheckout is aware of this issue and will get this fixed in an upcoming release.
+
+---
