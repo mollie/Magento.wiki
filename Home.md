@@ -7,10 +7,11 @@ Here you can find information about how to install, update and configure the Mol
 
 [2. Installation by FTP](wiki/Install-the-Mollie-Payment-extension)
 
-[3. Update by FTP](wiki/Update-the-Mollie-Payment-extension)
+[3. Installation using Composer (advanced)](wiki/Install-using-Composer)
 
+[4. Update by FTP](wiki/Update-the-Mollie-Payment-extension)
 
-[4. Configure the Mollie extension](wiki/Configure-the-Mollie-Payment-Extension)
+[5. Configure the Mollie extension](wiki/Configure-the-Mollie-Payment-Extension)
 
 **Note:** The installation and update process require an FTP access to your server. We always recommend that you make a backup of your webshop files, as well as the database.
 
